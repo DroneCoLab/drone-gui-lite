@@ -25,3 +25,7 @@ python dronemap.py
 The full walkthrough is in drone-sim-lite's
 [guide 5](https://github.com/DroneCoLab/drone-sim-lite/blob/main/docs/05-new-gui.md).
 WSL2 users: see `readme-wsl.txt` if Qt fails to start.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
